@@ -1,0 +1,36 @@
+{% import '_includes/forms.twig' as forms %}
+
+{{ forms.selectField({
+    label: 'Unit'|t('inch-length'),
+    instructions: 'Used when the author types a number without a unit.'|t('inch-length'),
+    id: 'unit',
+    name: 'unit',
+    options: {mm: 'mm', cm: 'cm', m: 'm', in: 'in'},
+    value: field.unit,
+    errors: field.getErrors('unit'),
+    disabled: readOnly,
+}) }}
+
+{{ forms.selectField({
+    label: 'Smallest fraction'|t('inch-length'),
+    id: 'denominator',
+    name: 'denominator',
+    options: {2: '1/2', 4: '1/4', 8: '1/8', 16: '1/16', 32: '1/32', 64: '1/64'},
+    value: field.denominator,
+    errors: field.getErrors('denominator'),
+    disabled: readOnly,
+}) }}
+
+{{ forms.selectField({
+    label: 'Show as'|t('inch-length'),
+    id: 'display',
+    name: 'display',
+    options: {
+        both: 'Millimetres and inches'|t('inch-length'),
+        mm: 'Millimetres'|t('inch-length'),
+        in: 'Inches'|t('inch-length'),
+    },
+    value: field.display,
+    errors: field.getErrors('display'),
+    disabled: readOnly,
+}) }}

@@ -1,0 +1,52 @@
+{
+    "name": "ello-lithuania/craft-inch-length",
+    "description": "A length field that reads 35 mm, 3.5 cm or 1 3/8 in, and Twig filters for inch fractions",
+    "type": "craft-plugin",
+    "keywords": [
+        "craft",
+        "cms",
+        "craftcms",
+        "craft-plugin",
+        "field",
+        "length",
+        "inch",
+        "millimetre",
+        "fraction",
+        "units"
+    ],
+    "homepage": "https://dirbtuvems.lt/craft-inch-length/",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Justas Arbatauskis",
+            "homepage": "https://dirbtuvems.lt/"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/ello-lithuania/craft-inch-length/issues",
+        "source": "https://github.com/ello-lithuania/craft-inch-length",
+        "docs": "https://dirbtuvems.lt/craft-inch-length/"
+    },
+    "require": {
+        "php": "^8.2",
+        "craftcms/cms": "^5.0.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ello\\craftinchlength\\": "src/"
+        }
+    },
+    "extra": {
+        "handle": "inch-length",
+        "name": "Inch Length",
+        "class": "ello\\craftinchlength\\Plugin",
+        "description": "A length field that reads 35 mm, 3.5 cm or 1 3/8 in, and Twig filters for inch fractions",
+        "developer": "dirbtuvems.lt",
+        "developerUrl": "https://dirbtuvems.lt/",
+        "documentationUrl": "https://dirbtuvems.lt/craft-inch-length/",
+        "changelogUrl": "https://raw.githubusercontent.com/ello-lithuania/craft-inch-length/main/CHANGELOG.md"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
