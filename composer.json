@@ -41,8 +41,8 @@
         "name": "Inch Length",
         "class": "ello\\craftinchlength\\Plugin",
         "description": "A length field that reads 35 mm, 3.5 cm or 1 3/8 in, and Twig filters for inch fractions",
-        "developer": "dirbtuvems.lt",
-        "developerUrl": "https://dirbtuvems.lt/",
+        "developer": "Kokybiška svetainė",
+        "developerUrl": "https://kokybiskasvetaine.lt/",
         "documentationUrl": "https://dirbtuvems.lt/craft-inch-length/",
         "changelogUrl": "https://raw.githubusercontent.com/ello-lithuania/craft-inch-length/main/CHANGELOG.md"
     },
